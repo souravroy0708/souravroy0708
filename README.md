@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sourav Kumar Roy 👋</h1>
+<h1 align="center">Hi, I am Sourav Kumar Roy </h1>
 <h3 align="center">Staff Data Engineer · 10+ years · Hyderabad, India</h3>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-### 👋 About Me
+### About Me
 
 I design systems that move data at scale — pipelines that don't miss SLAs, workflows that don't lose records, and platforms that hold up under real production load.
 
