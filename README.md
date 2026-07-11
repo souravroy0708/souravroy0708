@@ -110,6 +110,21 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
 
 ### 📊 GitHub Stats
 
+<!-- <p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=souravroy0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sourav Kumar Roy's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=souravroy0708&layout=compact&theme=tokyonight&hide_border=true" alt="Sourav Kumar Roy's most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=souravroy0708&theme=tokyonight&hide_border=true" alt="Sourav Kumar Roy's GitHub commit streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravroy0708&theme=tokyo-night&hide_border=true" alt="Sourav Kumar Roy's GitHub contribution activity graph" />
+</p> -->
+
+### 📊 GitHub Stats
+
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=souravroy0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sourav Kumar Roy's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=souravroy0708&layout=compact&theme=tokyonight&hide_border=true" alt="Sourav Kumar Roy's most used programming languages" />
@@ -121,6 +136,19 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravroy0708&theme=tokyo-night&hide_border=true" alt="Sourav Kumar Roy's GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=souravroy0708&theme=tokyonight&no-frame=true&row=1&column=7" alt="Sourav Kumar Roy's GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=souravroy0708&repo=data-engineer-codex&theme=tokyonight&hide_border=true" alt="data-engineer-codex repo card" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/souravroy0708?style=for-the-badge&color=2E9EF7" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/souravroy0708?style=for-the-badge&color=FF3621" alt="GitHub stars" />
 </p>
 
 ---
