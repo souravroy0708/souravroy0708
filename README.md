@@ -108,7 +108,7 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
 
 ---
 
-### 📊 GitHub Stats
+<!-- ### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=souravroy0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sourav Kumar Roy's GitHub stats" />
@@ -121,7 +121,7 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravroy0708&theme=tokyo-night&hide_border=true" alt="Sourav Kumar Roy's GitHub contribution activity graph" />
-</p>
+</p> -->
 
 ### 📊 GitHub Stats
 
