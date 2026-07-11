@@ -1,14 +1,20 @@
+<!--
+SEO keywords: Sourav Kumar Roy, Sourav Roy, Staff Data Engineer, Data Engineer Hyderabad,
+PySpark Developer, Databricks Engineer, AWS Data Engineer, Apache Airflow, Apache Kafka,
+Delta Lake, dbt, Lakehouse Architecture, Data Platform Engineer, Cigna Evernorth Data Engineer
+-->
+
 <h1 align="center">Hi, I am Sourav Kumar Roy </h1>
 <h3 align="center">Staff Data Engineer · 10+ years · Hyderabad, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+build+data+platforms+that+scale;PySpark+%7C+Airflow+%7C+Databricks+%7C+AWS;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+build+data+platforms+that+scale;PySpark+%7C+Airflow+%7C+Databricks+%7C+AWS;" alt="Sourav Kumar Roy - Staff Data Engineer building data platforms with PySpark, Airflow, Databricks, and AWS" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/souravroy6/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:tosourav6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://souravroy0708.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/souravroy6/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Sourav Kumar Roy on LinkedIn"/></a>
+  <a href="mailto:tosourav6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sourav Kumar Roy"/></a>
+  <a href="https://souravroy0708.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=github&logoColor=white" alt="Sourav Kumar Roy portfolio website"/></a>
 </p>
 
 ---
@@ -38,18 +44,18 @@ Currently working at **Cigna (Evernorth)** on healthcare data platforms. Previou
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white"/>
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka"/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white" alt="Delta Lake"/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white" alt="Scala"/>
 </p>
 
 ---
@@ -105,16 +111,16 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=souravroy0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=souravroy0708&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=souravroy0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sourav Kumar Roy's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=souravroy0708&layout=compact&theme=tokyonight&hide_border=true" alt="Sourav Kumar Roy's most used programming languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=souravroy0708&theme=tokyonight&hide_border=true" alt="commit streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=souravroy0708&theme=tokyonight&hide_border=true" alt="Sourav Kumar Roy's GitHub commit streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravroy0708&theme=tokyo-night&hide_border=true" alt="contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=souravroy0708&theme=tokyo-night&hide_border=true" alt="Sourav Kumar Roy's GitHub contribution activity graph" />
 </p>
 
 ---
@@ -134,5 +140,5 @@ B.Tech in Information Technology — Anna University (2012)
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=souravroy0708&style=flat-square&color=blue" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=souravroy0708&style=flat-square&color=blue" alt="Sourav Kumar Roy's GitHub profile view count" />
 </p>
