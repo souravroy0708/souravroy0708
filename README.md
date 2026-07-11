@@ -8,13 +8,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/souravroy6/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:tosourav6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://souravroy0708.github.io/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 ---
 
 ### About Me
 
-I design systems that move data at scale — pipelines that don't miss SLAs, workflows that don't lose records, and platforms that hold up under real production load.
+I design systems that move data at scale.
 
 Currently working at **Cigna (Evernorth)** on healthcare data platforms. Previously built the data layer for high-volume insurance pipelines at **Aon**.
 
@@ -65,10 +66,8 @@ Architected a cloud-native data platform on AWS (S3, EMR, Glue, Athena, Databric
 **Senior Data Engineer** — Aon, Bangalore · *Jan 2020 – Sep 2021*
 Built batch and real-time pipelines on GCP (Dataflow/Apache Beam, Pub/Sub, BigQuery) processing 5M+ daily insurance events. Designed BigQuery warehouse models improving query latency by 50–70%. Implemented Cloud Composer orchestration, reducing pipeline failures by 40%.
 
-**Data Engineer** — Mahindra Comviva, Bangalore · *Jun 2018 – Aug 2019*
-Built high-volume ETL pipelines (Spark, Hive, Kafka, HDFS) processing 10M+ telecom CDRs/day for fraud detection and billing.
 
-**Software Engineer – Data Systems** — Product Startups (Cassius / Recosense), Bangalore · *May 2014 – Jan 2018*
+**Software Engineer – Data Systems** — Product Startups (Cassius / Recosense), Bangalore · *May 2014 – Jan 2020*
 Built scalable backend services and data ingestion pipelines for analytics and recommendation platforms.
 
 ---
