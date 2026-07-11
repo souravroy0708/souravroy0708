@@ -142,9 +142,9 @@ AWS lakehouse consolidating multiple enterprise data sources using S3, Glue, and
   <img src="https://github-profile-trophy.vercel.app/?username=souravroy0708&theme=tokyonight&no-frame=true&row=1&column=7" alt="Sourav Kumar Roy's GitHub trophies" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=souravroy0708&repo=data-engineer-codex&theme=tokyonight&hide_border=true" alt="data-engineer-codex repo card" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/souravroy0708?style=for-the-badge&color=2E9EF7" alt="GitHub followers" />
