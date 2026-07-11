@@ -2,7 +2,7 @@
 <h3 align="center">Staff Data Engineer · 10+ years · Hyderabad, India</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+build+data+platforms+that+scale;PySpark+%7C+Databricks+%7C+AWS+%7C+GCP;Pipelines+that+don't+miss+SLAs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=I+build+data+platforms+that+scale;PySpark+%7C+Airflow+%7C+Databricks+%7C+AWS;" alt="Typing SVG" />
 </p>
 
 <p align="center">
