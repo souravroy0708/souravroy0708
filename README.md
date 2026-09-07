@@ -1,7 +1,7 @@
 <!--
 SEO keywords: Sourav Kumar Roy, Sourav Roy, Staff Data Engineer, Data Engineer Hyderabad,
 PySpark Developer, Databricks Engineer, AWS Data Engineer, Apache Airflow, Apache Kafka,
-Delta Lake, dbt, Lakehouse Architecture, Data Platform Engineer, Cigna Evernorth Data Engineer
+Delta Lake, dbt, Lakehouse Architecture, Data Platform Engineer, Data Engineer
 -->
 
 <h1 align="center">Hi, I am Sourav Kumar Roy </h1>
@@ -23,7 +23,7 @@ Delta Lake, dbt, Lakehouse Architecture, Data Platform Engineer, Cigna Evernorth
 
 I design systems that move data at scale.
 
-Currently working at **Cigna (Evernorth)** on healthcare data platforms. Previously built the data layer for high-volume insurance pipelines at **Aon**.
+Currently working at **Synchronmy** on healthcare data platforms. Previously built the data layer for high-volume insurance pipelines at **Aon**.
 
 | 10+ | 500M+ | 4h → 30m | 98% |
 |:---:|:---:|:---:|:---:|
@@ -62,10 +62,10 @@ Currently working at **Cigna (Evernorth)** on healthcare data platforms. Previou
 
 ### 💼 Experience
 
-**Staff Data Engineer** — Cigna (Evernorth), Hyderabad · *Feb 2026 – Present*
+**Staff Data Engineer** — Synchronmy, Hyderabad · *Feb 2026 – Present*
 Designing scalable PySpark pipelines on AWS and Databricks for healthcare analytics and operational reporting; building claims processing and member analytics solutions in a HIPAA-compliant environment.
 
-**Staff Data Engineer** — Cigna via Capgemini, Bangalore · *Sep 2021 – Jan 2026*
+**Staff Data Engineer** — Synchronmy via Capgemini, Bangalore · *Sep 2021 – Jan 2026*
 Architected a cloud-native data platform on AWS (S3, EMR, Glue, Athena, Databricks) serving 100+ users across Finance, Risk, and Analytics. Built PySpark pipelines processing 500M+ portfolio records for fraud detection and ML feature engineering. Modernised 10+ legacy ETL workflows, cutting runtime from 4 hours to 30 minutes and lifting reliability from 70% to 98%. Reduced EMR/Databricks compute cost by 30%.
 
 **Senior Data Engineer** — Aon, Bangalore · *Jan 2020 – Sep 2021*
